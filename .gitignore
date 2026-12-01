@@ -1,0 +1,13 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+
+## Build-Ausgaben
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.cache
+
+## macOS
+.DS_Store$
