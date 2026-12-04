@@ -27,5 +27,10 @@ namespace DemoProject
             clickCount++;
             lblCounter.Text = "Klicks: " + clickCount;
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            btnColor.BackColor = Color.Orange;
+        }
     }
 }

@@ -33,6 +33,7 @@ namespace DemoProject
             this.lblHelloWorld = new System.Windows.Forms.Label();
             this.btnCounter = new System.Windows.Forms.Button();
             this.lblCounter = new System.Windows.Forms.Label();
+            this.btnColor = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
@@ -73,11 +74,22 @@ namespace DemoProject
             this.lblCounter.TabIndex = 3;
             this.lblCounter.Text = "Klicks: 0";
             // 
+            // btnColor
+            // 
+            this.btnColor.Location = new System.Drawing.Point(13, 110);
+            this.btnColor.Name = "btnColor";
+            this.btnColor.Size = new System.Drawing.Size(75, 23);
+            this.btnColor.TabIndex = 4;
+            this.btnColor.Text = "Farbe";
+            this.btnColor.UseVisualStyleBackColor = true;
+            this.btnColor.Click += new System.EventHandler(this.button1_Click);
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(325, 145);
+            this.Controls.Add(this.btnColor);
             this.Controls.Add(this.lblCounter);
             this.Controls.Add(this.btnCounter);
             this.Controls.Add(this.lblHelloWorld);
@@ -95,6 +107,7 @@ namespace DemoProject
         private System.Windows.Forms.Label lblHelloWorld;
         private System.Windows.Forms.Button btnCounter;
         private System.Windows.Forms.Label lblCounter;
+        private System.Windows.Forms.Button btnColor;
     }
 }
 
