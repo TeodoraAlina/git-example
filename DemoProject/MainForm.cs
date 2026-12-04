@@ -32,5 +32,9 @@ namespace DemoProject
         {
             btnColor.BackColor = Color.Orange;
         }
+        private void btnCloseApplication_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
